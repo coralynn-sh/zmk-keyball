@@ -24,7 +24,7 @@
         combo_right_scroll {
             timeout-ms = <50>;
             key-positions = <33 34>;
-            bindings = <&mo 8>;
+            bindings = <&mo 3>;
         };
         combo_right_click {
             timeout-ms = <50>;
@@ -117,7 +117,6 @@
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans                          &trans  &trans
             >;
         };
-    };
 
         function_layer {
             bindings = <
@@ -127,4 +126,5 @@
 &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans                          &trans  &trans
             >;
         };
+    };
 };
